@@ -1,0 +1,12 @@
+Accuracy And Precision Report
+==========================================================
+Accuracy: 0.8000
+Precision: 1.0000
+Recall: 0.6667
+F1 Score: 0.8000
+
+Confusion Matrix
+True Positive: 4
+True Negative: 4
+False Positive: 0
+False Negative: 2

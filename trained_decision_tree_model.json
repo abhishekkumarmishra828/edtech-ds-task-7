@@ -1,0 +1,142 @@
+{
+  "algorithm": "manual Gini Decision Tree",
+  "features": [
+    "pclass",
+    "sex_encoded",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked_encoded"
+  ],
+  "target": "survived",
+  "max_depth": 3,
+  "min_samples_split": 4,
+  "train_rows": 40,
+  "test_rows": 10,
+  "tree_depth": 4,
+  "leaf_count": 6,
+  "metrics": {
+    "accuracy": 0.8,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "f1_score": 0.8,
+    "true_positive": 4,
+    "true_negative": 4,
+    "false_positive": 0,
+    "false_negative": 2
+  },
+  "tree": {
+    "samples": 40,
+    "gini": 0.5,
+    "survived_count": 20,
+    "not_survived_count": 20,
+    "predicted_class": 0,
+    "type": "decision",
+    "feature": "sex_encoded",
+    "threshold": 0.5,
+    "information_gain": 0.245,
+    "left_rule": "sex_encoded <= 0.5000",
+    "right_rule": "sex_encoded > 0.5000",
+    "left": {
+      "samples": 20,
+      "gini": 0.255,
+      "survived_count": 3,
+      "not_survived_count": 17,
+      "predicted_class": 0,
+      "type": "decision",
+      "feature": "pclass",
+      "threshold": 2.5,
+      "information_gain": 0.0675,
+      "left_rule": "pclass <= 2.5000",
+      "right_rule": "pclass > 2.5000",
+      "left": {
+        "samples": 8,
+        "gini": 0.4688,
+        "survived_count": 3,
+        "not_survived_count": 5,
+        "predicted_class": 0,
+        "type": "decision",
+        "feature": "age",
+        "threshold": 26.5,
+        "information_gain": 0.0938,
+        "left_rule": "age <= 26.5000",
+        "right_rule": "age > 26.5000",
+        "left": {
+          "samples": 2,
+          "gini": 0.0,
+          "survived_count": 0,
+          "not_survived_count": 2,
+          "predicted_class": 0,
+          "type": "leaf"
+        },
+        "right": {
+          "samples": 6,
+          "gini": 0.5,
+          "survived_count": 3,
+          "not_survived_count": 3,
+          "predicted_class": 0,
+          "type": "leaf"
+        }
+      },
+      "right": {
+        "samples": 12,
+        "gini": 0.0,
+        "survived_count": 0,
+        "not_survived_count": 12,
+        "predicted_class": 0,
+        "type": "leaf"
+      }
+    },
+    "right": {
+      "samples": 20,
+      "gini": 0.255,
+      "survived_count": 17,
+      "not_survived_count": 3,
+      "predicted_class": 1,
+      "type": "decision",
+      "feature": "pclass",
+      "threshold": 2.5,
+      "information_gain": 0.055,
+      "left_rule": "pclass <= 2.5000",
+      "right_rule": "pclass > 2.5000",
+      "left": {
+        "samples": 11,
+        "gini": 0.0,
+        "survived_count": 11,
+        "not_survived_count": 0,
+        "predicted_class": 1,
+        "type": "leaf"
+      },
+      "right": {
+        "samples": 9,
+        "gini": 0.4444,
+        "survived_count": 6,
+        "not_survived_count": 3,
+        "predicted_class": 1,
+        "type": "decision",
+        "feature": "fare",
+        "threshold": 17.35,
+        "information_gain": 0.254,
+        "left_rule": "fare <= 17.3500",
+        "right_rule": "fare > 17.3500",
+        "left": {
+          "samples": 7,
+          "gini": 0.2449,
+          "survived_count": 6,
+          "not_survived_count": 1,
+          "predicted_class": 1,
+          "type": "leaf"
+        },
+        "right": {
+          "samples": 2,
+          "gini": 0.0,
+          "survived_count": 0,
+          "not_survived_count": 2,
+          "predicted_class": 0,
+          "type": "leaf"
+        }
+      }
+    }
+  }
+}

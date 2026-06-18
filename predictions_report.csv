@@ -1,0 +1,11 @@
+passenger_id,pclass,sex,age,fare,embarked,survived,actual_label,predicted_label,correct_prediction
+14,3,male,39,31.28,S,0,not_survived,not_survived,True
+18,2,male,28,13.0,S,1,survived,not_survived,False
+20,3,female,28,7.23,C,1,survived,survived,True
+26,3,female,38,31.39,S,1,survived,not_survived,False
+27,3,male,28,7.23,C,0,not_survived,not_survived,True
+31,1,female,42,80.0,C,1,survived,survived,True
+33,1,male,45,83.48,S,0,not_survived,not_survived,True
+40,3,female,19,7.75,Q,1,survived,survived,True
+46,1,male,60,79.2,C,0,not_survived,not_survived,True
+49,1,female,29,100.0,C,1,survived,survived,True
